@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Practicando Ejercicios con Servlet</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f6fa;
+            color: #2f3640;
+            text-align: center;
+            padding: 40px;
+        }
+    </style>
+</head>
+<body>
+<!--Crear un formulario donde el usuario ingrese los valores de a, b, y c, y
+el servlet calcule las raíces reales usando la fórmula general. -->
+<h2><strong>Calculadora de Ecuaciones Cuadráticas</strong> </h2>
+
+<form action="/ServletEjercicios/ecuacionCuadratica" method="post">
+    <label for="a">a</label>
+    <input type="number" id="a" name="aServlet" required>
+    <br>
+    <label for="b">b</label>
+    <input type="number" id="b" name="bServlet" required>
+    <br>
+    <label for="c">c</label>
+    <input type="number" id="c" name="cServlet" required>
+    <br><br>
+    <button type="submit">Calcular</button>
+</form>
+<br><br>
+<a href="/ServletEjercicios/index.html">Volver</a>
+</body>
+</html>
